@@ -171,6 +171,18 @@ namespace GoruntuSiniflandirici
             }
         }
 
+        private void btnTopluTahmin_Click(object sender, EventArgs e)
+        {
+            if (!_tahminci.ModelYuklu)
+            {
+                MessageBox.Show("Model yüklü değil. Önce \"Modeli Eğit\"e basın.", "Toplu tahmin",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+            using var form = new TopluTahminFormu(_tahminci);
+            form.ShowDialog(this);
+        }
+
         // ---------------------------------------------------------------
         // Ekran güncelleme
         // ---------------------------------------------------------------
@@ -253,6 +265,7 @@ namespace GoruntuSiniflandirici
             btnKlasorSec.Enabled = !_mesgul;
             txtVeriKlasoru.Enabled = !_mesgul;
             btnGoruntuSec.Enabled = !_mesgul;
+            btnTopluTahmin.Enabled = !_mesgul;
         }
 
         private void DurumYaz(string mesaj)

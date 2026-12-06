@@ -33,6 +33,7 @@ namespace GoruntuSiniflandirici
             pbGoruntu = new PictureBox();
             pnlKomutlar = new FlowLayoutPanel();
             btnGoruntuSec = new Button();
+            btnTopluTahmin = new Button();
             tlpSag = new TableLayoutPanel();
             grpModel = new GroupBox();
             lblModel = new Label();
@@ -104,6 +105,7 @@ namespace GoruntuSiniflandirici
             // pnlKomutlar
             //
             pnlKomutlar.Controls.Add(btnGoruntuSec);
+            pnlKomutlar.Controls.Add(btnTopluTahmin);
             pnlKomutlar.Dock = DockStyle.Fill;
             pnlKomutlar.Name = "pnlKomutlar";
             pnlKomutlar.Padding = new Padding(0, 8, 0, 0);
@@ -117,6 +119,15 @@ namespace GoruntuSiniflandirici
             btnGoruntuSec.Text = "Görüntü Seç ve Tahmin Et";
             btnGoruntuSec.UseVisualStyleBackColor = true;
             btnGoruntuSec.Click += btnGoruntuSec_Click;
+            //
+            // btnTopluTahmin
+            //
+            btnTopluTahmin.Name = "btnTopluTahmin";
+            btnTopluTahmin.Size = new Size(250, 42);
+            btnTopluTahmin.TabIndex = 1;
+            btnTopluTahmin.Text = "Klasördeki Tümünü Tahmin Et";
+            btnTopluTahmin.UseVisualStyleBackColor = true;
+            btnTopluTahmin.Click += btnTopluTahmin_Click;
             //
             // tlpSag
             //
@@ -338,6 +349,7 @@ namespace GoruntuSiniflandirici
         private PictureBox pbGoruntu;
         private FlowLayoutPanel pnlKomutlar;
         private Button btnGoruntuSec;
+        private Button btnTopluTahmin;
         private TableLayoutPanel tlpSag;
         private GroupBox grpModel;
         private Label lblModel;
